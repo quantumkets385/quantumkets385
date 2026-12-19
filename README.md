@@ -1,6 +1,10 @@
-Hash-based post-quantum cryptography engineering, on-chain key-exposure measurement, and formal specification testing.
+`quantumkets385` is the GitHub account behind [@quantum_ket](https://x.com/quantum_ket) on X. I work on hash-based post-quantum cryptography, on-chain public-key exposure measurements, and formal specification testing for Bitcoin and Ethereum.
 
-Field notes and experiment write-ups are posted first on X at [@quantum_ket](https://x.com/quantum_ket).
+### BIP-363 (SHRINCS) Upstream Adoption
+
+![BIP-363 adoption proof](assets/bip363-adoption-proof.png)
+
+Verify directly on GitHub: [Review comment (`bitcoin/bips#2407`)](https://github.com/bitcoin/bips/pull/2407#issuecomment-7758476423) | [Adopted PR (`SHRINCS/shrincs-bip#198`, Merged)](https://github.com/SHRINCS/shrincs-bip/pull/198) | [BIP-363 commit (`748eae4`)](https://github.com/bitcoin/bips/commit/748eae4683bc2962d95e247d6a00efa6bb502784)
 
 ### Focus Areas
 
