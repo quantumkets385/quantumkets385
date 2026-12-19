@@ -14,6 +14,7 @@ Verify directly on GitHub: [Review comment (`bitcoin/bips#2407`)](https://github
 
 ### Public Repositories
 
+- [`rattle-sha256sum`](https://github.com/quantumkets385/rattle-sha256sum) - Formally verified, zero-`unsafe`, static-PIE FIPS 180-4 `sha256sum` in Anthropic Rattle (`-O3`, `113.3 KiB`, `264 KiB` RSS)
 - [`btc-pq-antt`](https://github.com/quantumkets385/btc-pq-antt) - Executable AnTT formal models of BIP-363 SHRINCS multi-key state binding and macOS Apple Silicon build script
 - [`btc-pq-exposure`](https://github.com/quantumkets385/btc-pq-exposure) - Bitcoin mainnet secp256k1 public-key exposure measurements and zero-dependency Go offline classifier
 - [`btc-p2mr-vectors`](https://github.com/quantumkets385/btc-p2mr-vectors) - Zero-dependency Go verifier and test vectors for Bitcoin BIP-360 (`P2MR` v0.13.0)
