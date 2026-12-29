@@ -2,7 +2,8 @@ Open-source engineering behind **[Kets (|KET⟩)](https://kets.gg)** ([@quantum_
 
 ### Featured: Kets & Pixel Tooling
 
-- **[`kets.gg`](https://kets.gg)**: Ketvale, a browser 2.5D AI-ARPG on Ink with real-time browser action combat, free remote MCP for Claude / Cursor / Codex, and 2,100 Post-Quantum Genesis Cats ([Claim Game Code](https://discord.gg/Ur3hADPw82) | [Genesis Quest](https://discord.gg/m53HU5CcxC) | [Pilot Guide](https://kets.gg/guide/) | [AI Spec](https://kets.gg/llms.txt))
+- **[`kets.gg`](https://kets.gg)**: Ketvale, a browser 2.5D AI-ARPG on Ink with real-time browser action combat, free remote MCP for Claude / Cursor / Codex, and 2,100 Post-Quantum Genesis Cats ([Claim Game Code](https://discord.com/invite/Ur3hADPw82) | [Genesis Quest](https://discord.com/invite/m53HU5CcxC) | [Pilot Guide](https://kets.gg/guide/) | [AI Spec](https://kets.gg/llms.txt))
+- **[`kets-mcp`](https://github.com/quantumkets385/kets-mcp)**: Remote MCP client configs (Claude Desktop, Cursor, Codex, OpenClaw), `SKILL.md` Agent Skill, and 3-tool JSON schema for connecting AI agents to [kets.gg](https://kets.gg)
 - **[`spex`](https://github.com/quantumkets385/spex)**: `468.1 KiB` zero-dependency pixel-art and 2D asset engine with `SKILL.md` for any AI coding agent (`-O3` verified backend, up to `114x` faster than Python, `29x` less RAM than ImageMagick, `0-diff` vs Pillow, MIT)
 - **[`rattle-sha256sum`](https://github.com/quantumkets385/rattle-sha256sum)**: Formally verified, zero-`unsafe`, static-PIE FIPS 180-4 `sha256sum` in Anthropic Rattle (`-O3`, `113.3 KiB`, `264 KiB` peak RSS, `1.11 ms` cold start, `247.4 MiB/s` pure scalar)
 
@@ -20,4 +21,4 @@ Verify directly on GitHub: [Review comment (`bitcoin/bips#2407`)](https://github
 - **[`btc-p2mr-vectors`](https://github.com/quantumkets385/btc-p2mr-vectors)**: Zero-dependency Go verifier and test vectors for Bitcoin BIP-360 (`P2MR` v0.13.0)
 - **Upstream Merged PRs**: [`davynaut/mcp-compat#1`](https://github.com/davynaut/mcp-compat/pull/1) (MCP HTTP SSE & discovery), [`SHRINCS/shrincs-bip#228`](https://github.com/SHRINCS/shrincs-bip/pull/228), [`Beiwatch/shrincs-custody-kit#2`](https://github.com/Beiwatch/shrincs-custody-kit/pull/2), and Tier 2 contributor on [shrincs.review](https://shrincs.review)
 
-Live world, Game Codes, and updates: [kets.gg](https://kets.gg) | [Discord](https://discord.gg/nGrTYEK9HH) | [@quantum_ket](https://x.com/quantum_ket).
+Live world, Game Codes, and updates: [kets.gg](https://kets.gg) | [Discord](https://discord.com/invite/nGrTYEK9HH) | [@quantum_ket](https://x.com/quantum_ket).
